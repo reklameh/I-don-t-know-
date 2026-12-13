@@ -149,6 +149,9 @@ nav {
     height: 300px;
 }
 
+#about {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
 .isiAbout {
     display: grid;
@@ -170,9 +173,9 @@ nav {
     
     border: 2px solid grey;
     border-radius: 20px;
-    border-bottom:  red solid;
-    box-shadow: 0 2px 2px red,
-                0 2px 3px red;
+    border-bottom:  aquamarine solid;
+    box-shadow: 0 2px 2px aquamarine,
+                0 2px 3px aquamarine;
     background: linear-gradient(
         rgb(140, 141, 141),
         rgb(5, 5, 5));
@@ -196,9 +199,9 @@ nav {
     
     border: 2px solid grey;
     border-radius: 20px;
-    border-bottom:  red solid;
-    box-shadow: 0 2px 2px red,
-                0 2px 3px red;
+    border-bottom:  aquamarine solid;
+    box-shadow: 0 2px 2px aquamarine,
+                0 2px 3px aquamarine;
     background: linear-gradient(
         rgb(140, 141, 141),
         rgb(5, 5, 5));
@@ -211,14 +214,13 @@ nav {
     grid-column: 1/7;
     grid-row: 2/2;
 
-    border: 2px solid grey;
+    border: 5px solid grey;
     border-radius: 20px;
-    border-bottom:  red solid;
-    box-shadow: 0 2px 2px red,
-                0 2px 3px red;
-    background: linear-gradient(
-        rgb(140, 141, 141),
-        white);
+    border-bottom:  aquamarine solid;
+    box-shadow: 0 2px 5px aquamarine,
+                0 2px 5px aquamarine;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 
     position: relative;
     top: -150px;
@@ -256,8 +258,8 @@ nav {
 
     background: radial-gradient(
         circle,
-        rgb(24, 24, 24), 
-        grey
+        rgb(164, 164, 164),
+        rgb(24, 24, 24) 
     );
 }
 
@@ -277,9 +279,51 @@ nav {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2em;
-    max-width: 3000px;
+    max-width: 1500px;
     margin: 50px auto;
+    margin-top: -1800px;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+
+
+.skill-ttl {
+    animation: floating 4s ease-in-out infinite;
+
+    border: 3px aquamarine solid;
+    border: 1px  solid;
+    border-radius: 20px;
+    height: 200px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter:opacity(5px) ;
+
+    text-align: center;
+    align-self: center;
+    
+    
+    
+}
+
+.skill-ttl h1 {
+    margin-top: 60px;
+
+    font-size: 48px;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+        box-shadow: 0 -15px 10px aquamarine;
+    }
+
+    50% {
+        transform: translateY(-120px);
+        box-shadow: 0 15px 10px aquamarine;
+    }
+}
+    
+
 
 .mySkills {
     border: 3px aquamarine solid;
@@ -296,7 +340,7 @@ nav {
 }
 
 .mySkills:hover {
-    transform: rotateY(-150px);
+    transform: translateY(-20px);
     box-shadow: 0 10px 20px 30px rgba(0, 0, 0, 0.25);
 }
 
@@ -306,6 +350,6 @@ nav {
     width: 60%;
     border-radius: 20px;
     object-fit: cover;
-    height: 350px;
+    height: 250px;
     margin-top: 50px;
 }
