@@ -273,21 +273,39 @@ nav {
     color: aliceblue;
 }
 
-.skill {
+#skill {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2em;
-    max-width: 1000px;
+    max-width: 3000px;
+    margin: 50px auto;
 }
 
 .mySkills {
-    border: 3px rgb(2, 78, 254) solid;
+    border: 3px aquamarine solid;
+    border-radius: 20px;
+    
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 5px 5px 20px aquamarine;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    transition: 0.3s ease;
 }
 
+.mySkills:hover {
+    transform: rotateY(-150px);
+    box-shadow: 0 10px 20px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+
 .mySkills img {
-    width: 9%;
+    width: 60%;
     border-radius: 20px;
     object-fit: cover;
-    height: 150px;
+    height: 350px;
     margin-top: 50px;
 }
