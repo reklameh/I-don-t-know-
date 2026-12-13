@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning JavaScript</title>
+
+    <style>
+        .tombol {
+            display: block;
+            position: relative;
+        }
+
+        button{
+            width: 500px;
+            height: 200px;
+            border: 2px solid;
+            border-radius: 20px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        #ubahIsi {
+            margin-bottom: 300px;
+        }
+
+        .teks-btn{
+            font-size: 28px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="ubahIsi" align="center">Hello, i'm learning JavaScript.</h1>
+    <div class="tombol">
+        <button onclick="meh()">
+            <span class="teks-btn">Donate Rp5.000</span>
+        </button>
+    </div>
+    <script src="main.js"></script>
+</body>
