@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+  <link rel="stylesheet" href="website.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halaman Login</title>
+</head>
+<body>
+  <main class="halaman_login">
+    <div class="judul">
+      <h1>Selamat Datang Di Halaman Login.</h1> 
+      <h2>Silahkan login untuk masuk</h2>
+    </div>
+
+    <section class="card-container">
+       <form class="login-card" action="/profil diri.html" method="get" onsubmit="return myButton(event)">
+            <fieldset>
+            <legend>Log in</legend>
+              <p>
+                <label class="input-usrname" for="username">Username</label>
+                <div class="input-content">
+                  <input type="text" id="username" name="username_akun" placeholder="Masukkan Username" required>
+                </div>
+              </p>
+              <p>
+                <label class="pw" for="password">Password</label>
+                <div class="input-content">
+                  <input type="password" id="password" name="pw_akun" placeholder="Masukkan Password" required>
+                </div>
+              </p>
+            </fieldset>
+
+            <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="Script.js"></script>
+ 
+</body>
+</html>

@@ -1,0 +1,64 @@
+    .halaman_login {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      position: relative;
+    }
+
+    .judul {
+      position: absolute;
+      left: 777px;
+      top: 235px;
+      translate: -50%;
+    }
+    
+
+    .login-card {
+      
+      align-items: center;
+      margin: 30px auto;
+      margin-top: 380px;
+      position: relative;
+    }
+
+    fieldset {
+      border: 3px solid black ;
+      border-radius: 20px;
+    }
+    
+    form {
+      width: 500px;
+      align-content: center;
+    }
+
+   
+    p .input-usrname {
+      text-align: center;
+      font-size: 28px;
+    }
+
+    p .pw {
+      text-align: center;
+      font-size: 28px;
+    }
+
+    .input-content {
+      text-align: center;
+    }
+
+    input {
+      height: 20px;
+      width: 500px;
+    }
+    
+    input::placeholder {
+      text-align: center;
+
+    }
+
+    button {
+      width: 75px;
+      height: 50px;
+      position: relative;
+      left: 20px;
+    }
