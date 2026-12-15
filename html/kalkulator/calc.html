@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator?</title>
+    <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+    <main>
+        <div id="mainCount" class="angka_">
+            <h1>0</h1>
+        </div>
+
+        <section class="numpad">
+            <button class="seven" onclick="input(7)">
+                <h1>7</h1>
+            </button>
+
+            <button class="eight" onclick="input(8)">
+                <h1>8</h1>
+            </button>
+            
+            <button onclick="input(9)" class="nine">
+                <h1>9</h1>
+            </button>
+
+            <button onclick="setOperator('/')" class="divide" onclick="input('÷')">
+                <h1>
+                    <span class="dvd-symbol">÷</span>
+                </h1>
+            </button>
+
+            <button onclick="input(4)" class="four">
+                <h1>4</h1>
+            </button>
+
+            <button onclick="input(5)" class="five">
+                <h1>5</h1>
+            </button>
+
+            <button onclick="input(6)" class="six">
+                <h1>6</h1>
+            </button>
+
+            <button onclick="setOperator('x')" class="multiply">
+                <h1>x</h1>
+            </button>
+
+            <button onclick="input(1)" class="one">
+                <h1>1</h1>
+            </button>
+
+            <button onclick="input(2)" class="two">
+                <h1>2</h1>
+            </button>
+
+            <button onclick="input(3)" class="three">
+                <h1>3</h1>
+            </button>
+
+            <button onclick="setOperator('-')" class="min">
+                <h1><span class="minSym">-</span></h1>
+            </button>
+
+            <button class="zero" onclick="input(0)">
+                <h1>0</h1>
+            </button>
+
+            <button onclick="input('.')" class="coma">
+                <h1>.</h1>
+            </button>
+
+            <button onclick="hasil()" class="equals">
+                <h1>=</h1>
+            </button>
+
+            <button onclick="setOperator('+')" class="plus">
+                <h1>+</h1>
+            </button>
+
+            <button type="reset" class="reset" onclick="resetBtn()">
+                <h1>CA</h1>
+            </button>
+        </section>
+    </main>
+
+    <script src="calc.js"></script>
+</body>
+</html>

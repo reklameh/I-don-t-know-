@@ -2,8 +2,7 @@ const body = document.body
 
 const angka = document.getElementById('angka')
 
-let count = 0;
-
+let count;
 function kurang() {
     count--;
     angka.textContent = count;
